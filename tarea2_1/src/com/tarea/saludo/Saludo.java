@@ -11,7 +11,7 @@ public class Saludo {
         Scanner sc = new Scanner(System.in);
 
         
-        String nombre = "Tu nombre completo";
+        String nombre = "Antonio Cordero Domínguez";
 
         System.out.print("Introduce tu fecha de nacimiento (dd/MM/yyyy): ");
         String fechaStr = sc.nextLine();
@@ -29,5 +29,6 @@ public class Saludo {
 
         sc.close();
     }
+	
 	
 }

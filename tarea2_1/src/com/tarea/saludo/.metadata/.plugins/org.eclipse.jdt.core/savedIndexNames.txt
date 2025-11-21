@@ -1,0 +1,2 @@
+INDEX VERSION 1.134+/home/diurno/Escritorio/Entornos de desarrollo/Tema 2/Actividad2.1/tarea2_1/tarea2_1/src/com/tarea/saludo/.metadata/.plugins/org.eclipse.jdt.core
+1865797976.index
